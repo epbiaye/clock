@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock & Alarm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-tab">
+            <div class="logo">Digital Clock</div>
+            <button id="blue" onclick="toggleTheme()">Dark</button>
+        </div>
+    </nav>
+
+    <br>
+    <main class="container">
+
+    <section class="slider">
+
+        <!-- Clock Card -->
+        <div class="card active" id="clockCard">
+
+            <div id="clock">00:00:00</div>
+            <div class="clock-date" id="clockDate">—</div>
+
+            <button class="nextBtn" onclick="showAlarm()">
+                Alarm →
+            </button>
+        </div>
+
+        <!-- Alarm Card -->
+        <div class="card" id="alarmCard">
+
+            <label for="alarmTime">Select Alarm Time</label>
+            <input type="time" id="alarmTime"><br>
+
+            <button class="set" onclick="setAlarm()">Set Alarm</button>
+            <button class="stop" onclick="stopAlarm()">Stop Alarm</button>
+
+            <div id="message"></div>
+
+            <button class="nextBtn" onclick="showClock()">
+                ← Clock
+            </button>
+
+        </div>
+
+    </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

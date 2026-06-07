@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    background: #222;
+    color: white;
+}
+
+body.light {
+    background: #f4f4f4;
+    color: #111;
+}
+
+body.light nav {
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+body.light .logo {
+    color: #111;
+}
+
+.nav-tab {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px;
+}
+
+.logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+    
+}
+
+#blue {
+    background-color: #3b82f6;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 350px;
+    background: #555;
+    text-align: center;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 10px auto;
+}
+
+.slider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#clock {
+    background: linear-gradient(135deg, #f0c040 0%, #60e0ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    transition: all .1s;
+    font-family: 'Space Mono', monospace;
+    font-size: 50px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    line-height: 0.9;
+}
+
+.nextBtn {
+    background: #3b82f6;
+    color: white;
+    margin-top: 10px;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.card {
+    width: 100%;
+    display: none;
+    text-align: center;
+    padding: 20px;
+}
+
+.card.active {
+    display: block;
+}
+
+input {
+    padding: 10px;
+    width: 150px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.set {
+    background: green;
+    color: white;
+}
+
+.stop {
+    background: red;
+    color: white;
+}
+
+#message {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.clock-date {
+    font-size: 1rem;
+    color: #efe;
+    margin-top: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
